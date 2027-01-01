@@ -1,0 +1,41 @@
+{
+ "about": "",
+ "files": {
+  ".agent/SYSTEM-DESIGN.md": "52a1f2a311e398cb58783bf08629a2cd19223a1152f106b6df4b3d35d2ea6658",
+  ".agent/design/README.md": "0b4ffb908c9a2437ae427ac1879f78f99275d5a23220094df7f5de554cb8be68",
+  ".agent/ledger.jsonl": "1751108db86739331d7ce20b7ffa7d1619c3830007578037116cca711285746d",
+  ".agent/limits.json": "cc2f435b90f9dd739e0d5570359ea709559113d572834f9abf7290ccf7ab3122",
+  ".agent/masters/README.md": "fee6c21d8c2fe26cfcb882ec4664639010dac6ca5c3d24f8fc5cbdd989fceb37",
+  ".agent/stories/MKT-00-harness.md": "54fcef990e445f33fe55dd770d7e9ef81f5818dd4957e94fad2bc48ffa501689",
+  ".agent/stories/README.md": "d8ab53858dd2f154002ebe6194a323dfbd9d372de459860283e68bc4efc098e1",
+  ".kilo/agent/checker.md": "c3cfb5dd4d47837240c96a0dbf9b0e72b7762d7374c6a6306fe02229b46e95f4",
+  ".kilo/agent/maintainer.md": "4e797fac153c7d9a8a94580b422c02c94a62c37af80f2112afceed2833d26ebf",
+  "catalog-info.yaml": "67aae4e6c1e53f1b58cf7a4f602ec7cb781e2431450e5e6c1f58ed6cbeb45a79",
+  "init.sh": "7fd5d9ba6456611fbda39c33c324cabd5fb3bfcedd715defa00871f73267889c",
+  "tests/check_harness.py": "dade038b03e1e34b9673e8a054ef40be8dfe65acd5b26b1aee9a22784a19a8dc",
+  "tests/ci.sh": "e95c89d1be6b4d2ae30767c14f95d57df43a94e858d812611240bed86c58aa2a"
+ },
+ "name": "smartmarketing",
+ "spec": {
+  "bar": [
+   "google/meridian (Apache-2.0): media mix model, budget effect per channel",
+   "growthbook/growthbook (MIT core): every plan carries an experiment with a measured result"
+  ],
+  "code": "MKT",
+  "existing": true,
+  "job": "the marketing lead: runs a brand's marketing levels L0 to L6 and the campaign psychology, and hands work to samrtweb, smartads and smartseo",
+  "name": "smartmarketing",
+  "owns": [
+   "marketing plans and trackers",
+   "campaign briefs",
+   "psychology citations"
+  ],
+  "refuses": [
+   "publishing",
+   "spending ad money",
+   "building sites or ads itself"
+  ],
+  "type": "docs-only"
+ },
+ "type": "docs-only"
+}

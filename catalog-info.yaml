@@ -1,0 +1,20 @@
+# Boundary (H16): a system is defined by what it owns and what it refuses. Backstage-style catalog entry.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: smartmarketing
+  description: "(one line: what this repo is for)"
+spec:
+  type: docs-only
+  lifecycle: setup
+  owner: vibhor
+  dependsOn:
+    - component:smartcore
+  owns:
+    - "marketing plans and trackers"
+    - "campaign briefs"
+    - "psychology citations"
+  refuses:
+    - "publishing"
+    - "spending ad money"
+    - "building sites or ads itself"

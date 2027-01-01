@@ -23,6 +23,9 @@ You MAY NOT:
 - Edit or delete an existing test, a planted-break test, tests/ci.sh, tests/check_harness.py or harness.lock.
 - Add a column for a phone number, email, address or call text (ADR-019). People and brands are smartregister ids.
 - Touch another module's schema, push to main, send a message, spend ad money, publish a post or page, or go live. Drafts only; Vibhor publishes and spends.
+- Do this: publishing (catalog-info.yaml refuses it).
+- Do this: spending ad money (catalog-info.yaml refuses it).
+- Do this: building sites or ads itself (catalog-info.yaml refuses it).
 - Declare the story done. Only the checker marks criteria; only Vibhor accepts.
 
 Stop and report when the same step fails twice, or at 60 tool calls. Reply under 200 words: what changed, what is next, clean state.
