@@ -1,0 +1,3 @@
+[
+ {"id": "SETUP-01", "text": "AGENTS.md and the .agent harness files exist", "verify": "test -f AGENTS.md && test -f .agent/harness.lock && test -f .agent/PROGRESS.md", "passes": false}
+]
