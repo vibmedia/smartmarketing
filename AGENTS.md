@@ -39,8 +39,8 @@ flowchart LR
 | Rule | Source |
 |---|---|
 | Drafts only: nothing is published, sent or spent by an agent; Vibhor publishes and spends | AGENTS.md of `/root/smartsite`; D-547 |
-| No price that is not in `prices.json` | `/data/nara/smartsite-all/repo/company/prices.json` |
-| Client words pass copy_guard and the no-slop gate | `/data/nara/.agent/skills/client-copy-guard/scripts/copy_guard.py`, `no_slop_gate.py` |
+| No price that is not in `prices.json` | `/root/anythingharness/shared/company/prices.json` |
+| Client words pass copy_guard and the no-slop gate | `/root/anythingharness/shared/guards/copy_guard.py`, `no_slop_gate.py` |
 | People and brands are smartregister ids; private values only in smartvault | ADR-019 in `/root/smartsite/adr/` |
 | Overlap with another part is told to Vibhor, never settled by an agent | plan section 15; `ah overlap` |
 | No agent merges to main | a person merges the pull request |
