@@ -10,7 +10,7 @@
   ".agent/stories/README.md": "d8ab53858dd2f154002ebe6194a323dfbd9d372de459860283e68bc4efc098e1",
   ".kilo/agent/checker.md": "c3cfb5dd4d47837240c96a0dbf9b0e72b7762d7374c6a6306fe02229b46e95f4",
   ".kilo/agent/maintainer.md": "4e797fac153c7d9a8a94580b422c02c94a62c37af80f2112afceed2833d26ebf",
-  "catalog-info.yaml": "67aae4e6c1e53f1b58cf7a4f602ec7cb781e2431450e5e6c1f58ed6cbeb45a79",
+  "catalog-info.yaml": "9ded2dedcf628481642a00b805694f2e1340476067dbcb8e1c7405c867d2ac17",
   "init.sh": "7fd5d9ba6456611fbda39c33c324cabd5fb3bfcedd715defa00871f73267889c",
   "tests/check_harness.py": "dade038b03e1e34b9673e8a054ef40be8dfe65acd5b26b1aee9a22784a19a8dc",
   "tests/ci.sh": "e95c89d1be6b4d2ae30767c14f95d57df43a94e858d812611240bed86c58aa2a"
@@ -22,6 +22,11 @@
    "growthbook/growthbook (MIT core): every plan carries an experiment with a measured result"
   ],
   "code": "MKT",
+  "consumes": [
+   "sales.deal.won.v1",
+   "register.brand.created.v1",
+   "seo.audit.done.v1"
+  ],
   "existing": true,
   "job": "the marketing lead: runs a brand's marketing levels L0 to L6 and the campaign psychology, and hands work to samrtweb, smartads and smartseo",
   "name": "smartmarketing",
@@ -29,6 +34,9 @@
    "marketing plans and trackers",
    "campaign briefs",
    "psychology citations"
+  ],
+  "provides": [
+   "marketing.brief.ready.v1"
   ],
   "refuses": [
    "publishing",

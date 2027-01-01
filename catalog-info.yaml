@@ -18,3 +18,9 @@ spec:
     - "publishing"
     - "spending ad money"
     - "building sites or ads itself"
+  providesEvents:
+    - "marketing.brief.ready.v1"
+  consumesEvents:
+    - "sales.deal.won.v1"
+    - "register.brand.created.v1"
+    - "seo.audit.done.v1"
