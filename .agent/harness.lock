@@ -1,6 +1,6 @@
 # The anythingharness version this repo is checked with (ADR-010). Raised only by a pull request.
 repo: https://github.com/vibmedia/anythingharness
 ref: build/v0.1.0
-commit: ceb5c88b1bfd2fca8e7b6a1614648f98dbed643a
+commit: d184d76cf1c65a7e0375ebe41de5b167a7c80f9c
 profile: smartsite
 pinned: 2027-01-01
