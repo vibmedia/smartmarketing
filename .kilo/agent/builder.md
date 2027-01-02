@@ -26,6 +26,7 @@ You MAY NOT:
 - Do this: publishing (catalog-info.yaml refuses it).
 - Do this: spending ad money (catalog-info.yaml refuses it).
 - Do this: building sites or ads itself (catalog-info.yaml refuses it).
+- Move, copy, change, switch off or delete anything listed in .agent/TAKEOVER.md, or its old copy. Each one is held until Vibhor asks for it by name (anythingharness .agent/takeover-approvals.jsonl).
 - Declare the story done. Only the checker marks criteria; only Vibhor accepts.
 
 Stop and report when the same step fails twice, or at 60 tool calls. Reply under 200 words: what changed, what is next, clean state.
