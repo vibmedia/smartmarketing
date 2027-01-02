@@ -1,0 +1,8 @@
+[
+ {
+  "id": "SETUP-01",
+  "text": "AGENTS.md and the .agent harness files exist and are well formed",
+  "verify": "python3 -I tests/check_harness.py",
+  "passes": false
+ }
+]

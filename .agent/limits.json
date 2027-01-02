@@ -1,0 +1,2 @@
+{"steps": 40, "tool_calls": 60, "minutes": 60, "spend_inr": 0, "same_call_twice": 2,
+ "note": "H2: read by code. spend_inr 0 means no paid call without Vibhor. same_call_twice: stop after the same step fails this many times (D-488)."}

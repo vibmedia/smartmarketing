@@ -1,0 +1,8 @@
+{
+  "folders": [
+    {"path": ".", "name": "smartmarketing (lead)"},
+    {"path": "../samrtweb", "name": "smartweb"},
+    {"path": "../smartads", "name": "smartads"},
+    {"path": "../smartseo", "name": "smartseo"}
+  ]
+}
