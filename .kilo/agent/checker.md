@@ -2,12 +2,24 @@
 description: Use to verify one smartmarketing story with a fresh context. Runs each criterion's verify command, writes evidence, sets passes. Never edits code or tests.
 mode: subagent
 permission:
+  read:
+    "*": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
   edit:
     "*": deny
     "/root/smartmarketing/.agent/evidence/**": allow
     "/root/smartmarketing/.agent/criteria.json": allow
     ".agent/evidence/**": allow
     ".agent/criteria.json": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
   bash:
     "*": deny
     "bash tests/ci.sh": allow
@@ -17,6 +29,14 @@ permission:
     "mkdir -p .agent/evidence/*": allow
     "git log*": allow
     "git diff*": allow
+    "*.env*": deny
+    "*secrets.env*": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+    "*vault get*": deny
+    "*printenv*": deny
+    "env": deny
+    "env *": deny
   webfetch: deny
 ---
 Harness: vibmedia/anythingharness (pinned in harness.lock). Roles from /root/smartsite/.kilo/agent/checker.md.

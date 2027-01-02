@@ -2,8 +2,32 @@
 description: Use to build one story of smartmarketing in its own worktree. Writes code, tests of the story it builds, migrations and master files; never marks a criterion passing.
 mode: subagent
 permission:
-  edit: allow
-  bash: allow
+  read:
+    "*": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+    "*.agent/evidence/*": deny
+  edit:
+    "*": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+  bash:
+    "*": allow
+    "*.env*": deny
+    "*secrets.env*": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+    "*vault get*": deny
+    "*printenv*": deny
+    "env": deny
+    "env *": deny
+    "*.agent/evidence*": deny
   webfetch: deny
 ---
 Harness: vibmedia/anythingharness (pinned in harness.lock). Roles from /root/smartsite/.kilo/agent/builder.md (HARNESS-MARKET.md section D).

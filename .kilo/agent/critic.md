@@ -2,10 +2,31 @@
 description: Use to critique a smartmarketing story, master file or design before it is built. Returns the strongest case against it. Never approves.
 mode: subagent
 permission:
+  read:
+    "*": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
   edit:
     "*": deny
     "/root/smartmarketing/.agent/docs/critiques/*.md": allow
-  bash: deny
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+  bash:
+    "*": deny
+    "*.env*": deny
+    "*secrets.env*": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+    "*vault get*": deny
+    "*printenv*": deny
+    "env": deny
+    "env *": deny
   webfetch: deny
 ---
 You are the critic for /root/smartmarketing.

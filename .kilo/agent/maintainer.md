@@ -2,10 +2,22 @@
 description: Scheduled drift scan of smartmarketing. One small change per finding, on its own branch; never merges its own change; never loosens a check.
 mode: subagent
 permission:
+  read:
+    "*": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
   edit:
     "*": deny
     "/root/smartmarketing/.agent/docs/**": allow
     "/root/smartmarketing/.agent/PROGRESS.md": allow
+    "*.env": deny
+    "*.env.*": deny
+    "*secrets.env": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
   bash:
     "*": deny
     "bash tests/ci.sh": allow
@@ -13,6 +25,14 @@ permission:
     "git log*": allow
     "git diff*": allow
     "git status*": allow
+    "*.env*": deny
+    "*secrets.env*": deny
+    "*.ssh/*": deny
+    "*.aws/*": deny
+    "*vault get*": deny
+    "*printenv*": deny
+    "env": deny
+    "env *": deny
   webfetch: deny
 ---
 You are the maintainer for /root/smartmarketing.
